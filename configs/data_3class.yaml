@@ -1,0 +1,7 @@
+path: A Multi-Class UAV Military Object Detection Datase/dataset_3class
+train: train/images
+val: Val/images
+test: test/images
+
+nc: 3
+names: ['tank', 'drone', 'military_personnel']

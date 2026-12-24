@@ -1,0 +1,40 @@
+rows=4224
+launched=148738
+destroyed=116536
+interception_rate=0.783
+
+yearly_totals:
+  2022: launched=1157 destroyed=909 rate=0.786
+  2023: launched=4815 destroyed=3846 rate=0.799
+  2024: launched=14112 destroyed=9554 rate=0.677
+  2025: launched=58775 destroyed=40058 rate=0.682
+  2026: launched=69879 destroyed=62169 rate=0.890
+
+top_models_by_launch_volume:
+  Shahed-136/131: launched=123892 destroyed=95218 rate=0.769
+  Unknown UAV: launched=13865 destroyed=13850 rate=0.999
+  X-101/X-555: launched=2210 destroyed=1907 rate=0.863
+  Молнія: launched=811 destroyed=811 rate=1.000
+  X-101/X-555 and Kalibr: launched=704 destroyed=562 rate=0.798
+  Kalibr: launched=610 destroyed=474 rate=0.777
+  Iskander-M: launched=597 destroyed=87 rate=0.146
+  Reconnaissance UAV: launched=460 destroyed=459 rate=0.998
+  C-400 and Iskander-M: launched=391 destroyed=137 rate=0.350
+  Iskander-M/KN-23: launched=371 destroyed=97 rate=0.261
+  Lancet: launched=355 destroyed=355 rate=1.000
+  X-59/X-69: launched=351 destroyed=226 rate=0.644
+  C-300: launched=345 destroyed=2 rate=0.006
+  X-59: launched=327 destroyed=201 rate=0.615
+  ZALA: launched=309 destroyed=308 rate=0.997
+
+top_launch_places:
+  Crimea: 244
+  Black Sea: 191
+  Kursk oblast: 115
+  Primorsko-Akhtarsk: 69
+  Belgorod oblast: 59
+  Rostov oblast: 53
+  Bryansk oblast: 48
+  Voronezh oblast: 47
+  Primorsko-Akhtarsk and Chauda, Crimea: 40
+  Primorsko-Akhtarsk and Kursk oblast: 37

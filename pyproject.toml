@@ -1,0 +1,23 @@
+[project]
+name = "aerial-object-detection"
+version = "0.1.0"
+description = "Aerial object detection and strike-data analysis demo"
+requires-python = ">=3.13"
+dependencies = [
+  "fastapi",
+  "pydantic",
+  "uvicorn",
+  "python-multipart",
+  "pandas",
+  "numpy",
+  "matplotlib",
+  "seaborn",
+  "pillow",
+  "tqdm",
+  "torch",
+  "torchvision",
+  "ultralytics",
+  "onnx",
+  "onnxruntime",
+  "coremltools; sys_platform == 'darwin'",
+]

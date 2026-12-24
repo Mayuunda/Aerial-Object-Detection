@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local data, checkpoints and generated reports
+/A Multi-Class UAV Military Object Detection Datase/
+/missile_attacks_daily.csv
+/missiles_and_uavs.csv
+runs/
+*.pt
+*.onnx
+*.mlmodel
+*.mlpackage/
+reports/*.pdf
+reports/*.png
+reports/*.jpg
+reports/class_grids/
+reports/orphan_labels_deleted.txt
+
+# Web
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+!.env.example
+
+# Local notes and tooling
+/plan.md
+/transcript
+.DS_Store
+.gstack/

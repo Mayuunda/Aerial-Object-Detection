@@ -1,0 +1,11 @@
+splits: {'train': 4923, 'Val': 1399, 'test': 667} {'train': 4923, 'Val': 1399, 'test': 667}
+class_counts: {'tank': 6120, 'drone': 1457, 'people': 5703, 'soldier': 2677}
+resolution_modes: [((640, 640), 5428), ((1280, 720), 256), ((1920, 1080), 83), ((1920, 1088), 71), ((1000, 1000), 28), ((594, 396), 27), ((500, 500), 24), ((300, 300), 24), ((800, 800), 24), ((600, 600), 19)]
+boxes_per_image_mean: 2.2831592502503937
+boxes_per_image_max: 67
+area_bins: {'medium': 7759, 'small': 1926, 'large': 6272}
+cooccurrence:
+tank {'soldier': 327}
+drone {}
+people {}
+soldier {'tank': 327}
